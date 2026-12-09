@@ -1,5 +1,5 @@
 (function(){
-var K="moha_consent",ID=document.currentScript.getAttribute("data-id"),b=document.getElementById("cb");
+var K="moha_consent",ID="G-PWCPDLEHVR",b=document.getElementById("cb");
 b.style.cssText="display:none;position:fixed;left:0;right:0;bottom:0;background:#0e1a2b;color:#fff;padding:14px 20px calc(18px + env(safe-area-inset-bottom,0px));z-index:2147483000;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center;touch-action:manipulation";
 ["cba","cbd"].forEach(function(i){var e=document.getElementById(i);e.style.minHeight="44px";e.style.minWidth="96px";e.style.padding="12px 24px";e.style.touchAction="manipulation"});
 var ar=(document.documentElement.getAttribute("lang")||"").toLowerCase().indexOf("ar")===0,sp=b.querySelector("span");
